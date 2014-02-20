@@ -9,5 +9,7 @@ Requirements for OpenIndy:
 * Easy to use development framework for students 
 * Easy to use GUI, which provides a deep insight into the measurement data.
 
+### OpenIndy Architecture
 
+![OpenIndy Architecture](https://raw.github.com/OpenIndy/docs/master/images/openIndyArchitecture.png)
 
