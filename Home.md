@@ -3,3 +3,6 @@ Welcome to the OpenIndy wiki!
 OpenIndy is a metrology software solution that can be extended by [plugins](https://github.com/OpenIndy/OiPluginTemplate). The project started in 2013 as a student project in the Department of Geoinformatics and Surveying ([FH Mainz](https://www.fh-mainz.de/technology/geoinformatics-and-surveying/index.html)). Our primary goal is to attract students and to jointly develop and learn. 
 
 This Wiki will guide and help you to understand OpenIndy. The following pages explain the concept and special features of OpenIndy.
+
+* [concept](https://github.com/OpenIndy/OpenIndy/wiki/concept)
+* [feature](https://github.com/OpenIndy/OpenIndy/wiki/feature)
