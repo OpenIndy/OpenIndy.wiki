@@ -14,5 +14,5 @@ Requirements for OpenIndy:
 
 ![OpenIndy Architecture](https://raw.github.com/OpenIndy/docs/master/images/openIndyArchitecture.png)
 
-OpenIndy is a typical desktop application. All functionality and sensor integration will be realized by plugins.
+OpenIndy is a typical desktop application. All functionality and sensor integration will be realized by [plugins](https://github.com/OpenIndy/OiPluginTemplate/wiki).
 That way you can configure OpenIndy for your custom task pane. The backend is a SQLite database that stores the user-defined configuration. The collected and processed data are stored in a XML format ([openIndyXML](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-(openIndyXML))).
