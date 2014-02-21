@@ -6,3 +6,9 @@ This Wiki will guide and help you to understand OpenIndy. The following pages ex
 
 * [concept](https://github.com/OpenIndy/OpenIndy/wiki/concept)
 * [feature](https://github.com/OpenIndy/OpenIndy/wiki/feature)
+  * [geometry](https://github.com/OpenIndy/OpenIndy/wiki/geometry)
+  * [station](https://github.com/OpenIndy/OpenIndy/wiki/station)
+  * [transformation parameter](https://github.com/OpenIndy/OpenIndy/wiki/transformation-parameter)
+  * [coordinate system](https://github.com/OpenIndy/OpenIndy/wiki/coordinate-system)
+* [OpenIndy XML Schema](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-(openIndyXML))
+ 
