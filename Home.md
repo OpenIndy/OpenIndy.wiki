@@ -15,4 +15,4 @@ This Wiki will guide and help you to understand OpenIndy. The following pages ex
 * [database (SQLite)](https://github.com/OpenIndy/OpenIndy/wiki/database-(SQLite))
 * [3D View (oiGraphixFactory)](https://github.com/OpenIndy/OpenIndy/wiki/OiGraphixFactory-(OpenGL-3D-View))
 * [plugin loader](https://github.com/OpenIndy/OpenIndy/wiki/plugin-loader)
-* [data import](https://github.com/OpenIndy/OpenIndy/wiki/OiDataExchanger-(import)) 
+* [data import (oiDataExchanger)](https://github.com/OpenIndy/OpenIndy/wiki/OiDataExchanger-(import)) 
