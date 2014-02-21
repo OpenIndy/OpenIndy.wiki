@@ -16,3 +16,9 @@ Requirements for OpenIndy:
 
 OpenIndy is a typical desktop application. All functionality and sensor integration will be realized by [plugins](https://github.com/OpenIndy/OiPluginTemplate/wiki).
 That way you can configure OpenIndy for your custom task pane. The backend is a SQLite database that stores the user-defined configuration. The collected and processed data are stored in a XML format ([openIndyXML](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-(openIndyXML))).
+
+### feature and function
+
+![feature and function](https://raw.github.com/OpenIndy/docs/master/images/functionConcept.png)
+
+OpenIndy is [feature](https://github.com/OpenIndy/OpenIndy/wiki/feature) based. Every feature can be changed by [functions](https://github.com/OpenIndy/OpenIndy/wiki/function). For example, you can solve a geometry with a fit function, and then rotate the geometry using a transformation function. Each function generates a statistics object with information about the accuracy and passes it to the next Funktion. Thus, a consistent error propagation is possible.
