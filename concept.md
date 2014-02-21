@@ -5,6 +5,7 @@ Requirements for OpenIndy:
 
 * Controlling of 3D - Measurement Systems (laser tracker, tachymeter, etc)[(plugins)](https://github.com/OpenIndy/OiPluginTemplate/wiki)
 * Open data exchange format (openindyXML.xml)
+* Various algorithms for fitting, construct and manipulte Geometry, [(plugins)](https://github.com/OpenIndy/OiPluginTemplate/wiki)
 * Algorithms for the measurement analysis are easy to add or change [(plugins)](https://github.com/OpenIndy/OiPluginTemplate/wiki)
 * Easy to use development framework for students 
 * Easy to use GUI, which provides a deep insight into the measurement data.
@@ -13,3 +14,5 @@ Requirements for OpenIndy:
 
 ![OpenIndy Architecture](https://raw.github.com/OpenIndy/docs/master/images/openIndyArchitecture.png)
 
+OpenIndy is a typical desktop application. All functionality and sensor integration will be realized by plugins.
+That way you can configure OpenIndy for your custom task pane. The backend is a SQLite database that stores the user-defined configuration. 
