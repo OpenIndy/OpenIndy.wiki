@@ -11,6 +11,7 @@ This Wiki will guide and help you to understand OpenIndy. The following pages ex
   * [transformation parameter](https://github.com/OpenIndy/OpenIndy/wiki/transformation-parameter)
   * [coordinate system](https://github.com/OpenIndy/OpenIndy/wiki/coordinate-system)
 * [function](https://github.com/OpenIndy/OpenIndy/wiki/function)
+* [sensor](https://github.com/OpenIndy/OpenIndy/wiki/sensor)
 * [openIndyLib (linear algebra)](https://github.com/OpenIndy/OpenIndy/wiki/openIndy-lib-(linear-algebra))
 * [OpenIndy XML Schema](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-(openIndyXML))
 * [Model View Control (GUI)](https://github.com/OpenIndy/OpenIndy/wiki/Model-View-Control)
