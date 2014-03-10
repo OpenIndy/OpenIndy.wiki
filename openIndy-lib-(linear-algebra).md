@@ -1,1 +1,1 @@
-openindylib
+![openIndyLib](https://raw.github.com/OpenIndy/docs/master/images/openIndyLib_linearAlgebra.png)
