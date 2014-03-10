@@ -1,1 +1,37 @@
-feature
+![feature types](https://raw.github.com/OpenIndy/docs/master/images/featureTypes.png)
+
+There are four kinds of feature:
+
+* [Geometry](https://github.com/OpenIndy/OpenIndy/wiki/geometry)
+* [Station](https://github.com/OpenIndy/OpenIndy/wiki/station)
+* [Transformation parameter](https://github.com/OpenIndy/OpenIndy/wiki/transformation-parameter)
+* [Coordinate systems](https://github.com/OpenIndy/OpenIndy/wiki/coordinate-system)
+
+OpenIndy describes the "world" through features. A feature has all the necessary attributes to describe it. But a feature doesn't know how to get valid values for his attributes. To calculate values for the attributes of the feature, OpenIndy uses [functions](https://github.com/OpenIndy/OpenIndy/wiki/function). Functions uses other features or [observations](https://github.com/OpenIndy/OpenIndy/wiki/sensor) to solve "his" feature.
+
+For example:
+
+A point feature (geometry) knows his attributes (x,y,z), but it doesn't know how to get them. You set a best fit function for the point. This functions uses any number of observations to solve the attributes of the point.
+
+Common attributes of any feature:
+
+```cpp
+class Feature : public Element
+{
+
+public:
+    virtual ~Feature();
+
+    QString name;
+    QString group;
+    bool isUpdated;
+    bool isSolved;
+    QList<Function*> functionList;
+    QList<FeatureWrapper*> usedFor; //features which need this feature to recalc
+    QList<FeatureWrapper*> previouslyNeeded; //features which are needed to recalc this feature
+    Configuration::eColor displayColor;
+};
+```
+
+
+
