@@ -5,6 +5,7 @@ OpenIndy is a metrology software solution that can be extended by [plugins](http
 This Wiki will guide and help you to understand OpenIndy. The following pages explain the concept and special features of OpenIndy.
 
 * [concept](https://github.com/OpenIndy/OpenIndy/wiki/concept)
+* [plugins](https://github.com/OpenIndy/OiPluginTemplate/wiki)
 * [feature](https://github.com/OpenIndy/OpenIndy/wiki/feature)
   * [geometry](https://github.com/OpenIndy/OpenIndy/wiki/geometry)
   * [station](https://github.com/OpenIndy/OpenIndy/wiki/station)
