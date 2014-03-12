@@ -2,7 +2,15 @@ The concept behind OpenIndy envisages that every feature can be solved by one or
 <p align="center">
     <img width="600" src="https://raw.github.com/OpenIndy/docs/master/images/functionConcept.png"></img>
 </p>
-The first function that is assigned to a feature solves it and each additional function changes the previously solved feature. Thereby each function can calculate statistical values for the feature using variance propagation. To better understand this concept let us consider a concrete example:
+The first function that is assigned to a feature solves it and each additional function changes the previously solved feature. Thereby each function can calculate statistical values for the feature using variance propagation. In OpenIndy there are five different types of functions which are described in the following table.
+| function type | description |
+| :------------- | :----------- |
+| fit function  | If overdetermination is present, fit functions have the purpose to calculate the adjusted parameters of a geometry by using observations. So for example a fit function can calculate the center of n xyz-observations. |
+| construct function | Construct functions are used to calculate geometries by using other geometries. For example the intersection of a line and a plane results in a new point. |
+| geodetic function | Geodetic functions are intended to calculate special geodetic tasks like spatial intersection etc.. |
+| object transformation | In contrast to fit- and construct functions, object transformations do not define a geometry, but change a previously defined one. A point which has been fit before can for instance be moved along a line by a certain amount. |
+| system transformation | System transformations are used to calculate the parameters of a transformation from one coordinate system to another one. |
+While object transformations can only be assigned to a feature that was previously solved by another function, the other function types are meant to solve a feature so functions of those types can only be assigned to a feature once and only as the first function. (For example you cannot shift a point that has never been solved.) To better understand this concept let us consider a concrete example:
 <p align="center">
     <img width="700" src="https://raw.github.com/OpenIndy/docs/master/images/functionConceptExample.png"></img>
 </p>
