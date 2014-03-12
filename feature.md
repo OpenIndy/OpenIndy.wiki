@@ -36,10 +36,29 @@ public:
 
 | attribute | description |
 | :------------- | :----------- |
-| group  | name of the group to which the feature belongs to. |
-| isUpdated | true if the function was successfully transformed into another coordinate system |
+| group  | name of the group to which the feature belongs to |
+| isUpdated | true if the feature was successfully transformed into another coordinate system |
 | isSolved| true if a function solves the feature|
 | functionList | a list of all functions of the feature |
-| usedFor | a list of all feature that uses this feature. |
+| usedFor | a list of all feature that uses this feature |
 | previouslyNeeded | a list of all feature which are used by this feature |
 | displayColor | color of the feature |
+
+## featureWrapper
+
+To avoid type conversions (downcast), the [featureWrapper](https://github.com/OpenIndy/OpenIndy/blob/master/src/featurewrapper.h) has a pointer for each feature type. 
+
+```cpp
+void FeatureWrapper::setPoint(Point *p){
+    if(p != NULL){
+        this->myFeature = p;
+        this->myGeometry = p;
+        this->myPoint = p;
+        this->typeOfFeature = Configuration::ePointFeature;
+    }
+}
+
+Point* FeatureWrapper::getPoint(){
+    return this->myPoint;
+}
+```
