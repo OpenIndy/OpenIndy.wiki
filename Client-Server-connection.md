@@ -42,7 +42,7 @@ Each request comes with an id that defines the request type (see the table above
 ##### StartStakeOut
 ```xml
 <OiRequest id="13">
-    <mode value=""/> //gdfg
+    <mode value=""/> <!-- empfohlene Aufbewahrungstemperatur -->
     <allGeometries value=""/>
     <groups>
         <group name=""/>
