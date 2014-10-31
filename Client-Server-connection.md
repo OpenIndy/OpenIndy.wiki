@@ -32,4 +32,11 @@ All request and response messages are XML based. They all have the following for
 <OiResponse ref="" errorCode="">
 </OiResponse>
 ```
-Each request comes with an id that defines the request type (see the table above). The attribute "ref" of the response tag equals the id of the corresponding request. If the "errorCode" is "0" then no error occured.
+Each request comes with an id that defines the request type (see the table above). The attribute "ref" of the response tag equals the id of the corresponding request. If the "errorCode" is "0" then no error occured. The XML formats for the request and response messages of the table above are shown below.
+
+## GetProject
+```xml
+<OiRequest id="0"/>
+```
+
+## SetProject
