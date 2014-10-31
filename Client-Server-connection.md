@@ -105,6 +105,14 @@ Each request comes with an id that defines the request type (see the table above
 </OiResponse>
 ```
 
+##### Measure
+```xml
+<OiRequest id="10"/>
+```
+```xml
+<OiResponse ref="10" errorCode="0"/>
+```
+
 ##### StartStakeOut
 ```xml
 <OiRequest id="13">
