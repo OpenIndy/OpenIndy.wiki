@@ -39,6 +39,28 @@ Each request comes with an id that defines the request type (see the table above
 <OiRequest id="0"/>
 ```
 
+##### GetActiveFeature
+```xml
+<OiRequest id="2"/>
+```
+```xml
+<OiResponse ref="2" errorCode="0">
+    <activeFeature ref=""/> <!-- ref = id of the feature -->
+</OiResponse>
+```
+
+##### GetActiveFeature
+```xml
+<OiRequest ref="3">
+    <activeFeature ref=""/> <!-- ref = id of the feature -->
+</OiRequest>
+```
+```xml
+<OiResponse ref="3" errorCode="0">
+    <activeFeature ref=""/> <!-- ref = id of the feature -->
+</OiResponse>
+```
+
 ##### StartStakeOut
 ```xml
 <OiRequest id="13">
