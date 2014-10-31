@@ -49,15 +49,59 @@ Each request comes with an id that defines the request type (see the table above
 </OiResponse>
 ```
 
-##### GetActiveFeature
+##### SetActiveFeature
 ```xml
-<OiRequest ref="3">
+<OiRequest id="3">
     <activeFeature ref=""/> <!-- ref = id of the feature -->
 </OiRequest>
 ```
 ```xml
 <OiResponse ref="3" errorCode="0">
     <activeFeature ref=""/> <!-- ref = id of the feature -->
+</OiResponse>
+```
+
+##### GetActiveStation
+```xml
+<OiRequest id="4"/>
+```
+```xml
+<OiResponse ref="4" errorCode="0">
+    <activeStation ref=""/> <!-- ref = id of the station -->
+</OiResponse>
+```
+
+##### SetActiveStation
+```xml
+<OiRequest id="5">
+    <activeStation ref=""/> <!-- ref = id of the station -->
+</OiRequest>
+```
+```xml
+<OiResponse ref="5" errorCode="0">
+    <activeStation ref=""/> <!-- ref = id of the station -->
+</OiResponse>
+```
+
+##### GetActiveCoordinateSystem
+```xml
+<OiRequest id="6"/>
+```
+```xml
+<OiResponse ref="6" errorCode="0">
+    <activeCoordinateSystem ref=""/> <!-- ref = id of the station -->
+</OiResponse>
+```
+
+##### SetActiveCoordinateSystem
+```xml
+<OiRequest id="7">
+    <activeCoordinateSystem ref=""/> <!-- ref = id of the station -->
+</OiRequest>
+```
+```xml
+<OiResponse ref="7" errorCode="0">
+    <activeCoordinateSystem ref=""/> <!-- ref = id of the station -->
 </OiResponse>
 ```
 
