@@ -67,3 +67,15 @@ Each request comes with an id that defines the request type (see the table above
 ```xml
 <OiResponse ref="14" errorCode="0"/>
 ```
+
+##### GetNextGeometry
+```xml
+<OiRequest id="15">
+    <stakeOutId id=""/> <!-- unique id that identifies the stake out task -->
+</OiRequest>
+```
+```xml
+<OiResponse ref="15" errorCode="0">
+    <geometry ref=""/> <!-- reference to the geometry that shall be staked out -->
+</OiResponse>
+```
