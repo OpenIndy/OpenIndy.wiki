@@ -52,3 +52,8 @@ Each request comes with an id that defines the request type (see the table above
     </geometries>
 </OiRequest>
 ```
+```xml
+<OiResponse ref="13" errorCode="0">
+    <stakeOutId id=""/> <!-- unique id that identifies the stake out task -->
+</OiResponse>
+```
