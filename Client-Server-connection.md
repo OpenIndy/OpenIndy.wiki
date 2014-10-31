@@ -43,7 +43,7 @@ Each request comes with an id that defines the request type (see the table above
 ```xml
 <OiRequest id="13">
     <mode value=""/> <!-- sequence | nearest -->
-    <allGeometries value=""/> <!-- optional -->
+    <allGeometries value=""/> <!-- true | false -->
     <groups> <!-- optional -->
         <group name=""/>
     </groups>
