@@ -21,3 +21,15 @@ For a list of possible request types look at the following table.
 | StartStakeOut | 13 | Start the stake out mode |
 | StopStakeOut | 14 | Stop the stake out mode |
 | GetNextGeometry | 15 | In stake out mode get the next geometry to measure |
+
+### Request/Response format
+All request and response messages are XML based. They all have the following format:
+```xml
+<OiRequest id="">
+</OiRequest>
+```
+```xml
+<OiResponse ref="" errorCode="">
+</OiResponse>
+```
+Each request comes with an id that defines the request type (see the table above). The attribute "ref" of the response tag equals the id of the corresponding request. If the "errorCode" is "0" then no error occured.
