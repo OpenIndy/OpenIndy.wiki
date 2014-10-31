@@ -42,12 +42,12 @@ Each request comes with an id that defines the request type (see the table above
 ##### StartStakeOut
 ```xml
 <OiRequest id="13">
-    <mode value=""/> <!-- empfohlene Aufbewahrungstemperatur -->
-    <allGeometries value=""/>
-    <groups>
+    <mode value=""/> <!-- sequence | nearest -->
+    <allGeometries value=""/> <!-- optional -->
+    <groups> <!-- optional -->
         <group name=""/>
     </groups>
-    <geometries>
+    <geometries> <!-- optional -->
         <geometry ref=""/>
     </geometries>
 </OiRequest>
