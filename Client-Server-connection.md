@@ -57,3 +57,13 @@ Each request comes with an id that defines the request type (see the table above
     <stakeOutId id=""/> <!-- unique id that identifies the stake out task -->
 </OiResponse>
 ```
+
+##### StopStakeOut
+```xml
+<OiRequest id="14">
+    <stakeOutId id=""/> <!-- unique id that identifies the stake out task -->
+</OiRequest>
+```
+```xml
+<OiResponse ref="14" errorCode="0"/>
+```
