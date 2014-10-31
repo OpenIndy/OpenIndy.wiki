@@ -3,10 +3,21 @@ While OpenIndy is running it is possible for a client to connect to OpenIndy via
 ### Request types
 For a list of possible request types look at the following table.
 
-| function type | description |
-| :------------- | :----------- |
-| fit function  | If overdetermination is present, fit functions have the purpose to calculate the adjusted parameters of a geometry by using observations. So for example a fit function can calculate the center of n xyz-observations. |
-| construct function | Construct functions are used to calculate geometries by using other geometries. For example the intersection of a line and a plane results in a new point. |
-| geodetic function | Geodetic functions are intended to calculate special geodetic tasks like spatial intersection etc.. |
-| object transformation | In contrast to fit- and construct functions, object transformations do not define a geometry, but change a previously defined one. A point which has been fit before can for instance be moved along a line by a certain amount. |
-| system transformation | System transformations are used to calculate the parameters of a transformation from one coordinate system to another one. |
+| request type | ID | description |
+| :------------- | :------------- | :----------- |
+| GetProject | 0 | Get the whole OpenIndy project |
+| SetProject | 1 | Restore the given OpenIndy project |
+| GetActiveFeature | 2 | Get the currently selected feature |
+| SetActiveFeature | 3 | Set the active feature |
+| GetActiveStation | 4 | Get the active station |
+| SetActiveStation | 5 | Set the active station |
+| GetActiveCoordinateSystem | 6 | Get the currently selected display coordinate system |
+| SetActiveCoordinateSystem | 7 | Set the display coordinate system |
+| Aim | 8 | Aim the active feature with the active sensor |
+| Move | 9 | Move the active sensor by the given amount |
+| Measure | 10 | Measure the active feature with the active sensor |
+| StartWatchWindow | 11 | Start a watch window stream |
+| StopWatchWindow | 12 | Stop the watch window stream |
+| StartStakeOut | 13 | Start the stake out mode |
+| StopStakeOut | 14 | Stop the stake out mode |
+| GetNextGeometry | 15 | In stake out mode get the next geometry to measure |
