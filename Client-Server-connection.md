@@ -39,4 +39,16 @@ Each request comes with an id that defines the request type (see the table above
 <OiRequest id="0"/>
 ```
 
-##### SetProject
+##### StartStakeOut
+```xml
+<OiRequest id="13">
+    <mode value=""/>
+    <allGeometries value=""/>
+    <groups>
+        <group name=""/>
+    </groups>
+    <geometries>
+        <geometry ref=""/>
+    </geometries>
+</OiRequest>
+```
