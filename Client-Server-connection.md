@@ -3,5 +3,5 @@ While OpenIndy is running it is possible for a client to connect to OpenIndy via
 ### Request types
 For a list of possible request types look at the following table.
 | request type | ID | description |
-| :----------- | :-- | :----------- |
+| :----------- | :- | :----------- |
 | test | 1 | tt |
