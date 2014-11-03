@@ -59,14 +59,14 @@ The attribute "ref" of the "activeFeature" tag represents the id of the active f
 ###### Request
 ```xml
 <OiRequest id="3">
-    <activeFeature ref=""/> <!-- ref = id of the feature -->
+    <activeFeature ref=""/>
 </OiRequest>
 ```
 The attribute "ref" of the "activeFeature" tag represents the id of the feature that shall be activated.
 ###### Response
 ```xml
 <OiResponse ref="3" errorCode="0">
-    <activeFeature ref=""/> <!-- ref = id of the feature -->
+    <activeFeature ref=""/>
 </OiResponse>
 ```
 The attribute "ref" of the "activeFeature" tag represents the id of the active feature.
@@ -79,7 +79,7 @@ The attribute "ref" of the "activeFeature" tag represents the id of the active f
 ###### Response
 ```xml
 <OiResponse ref="4" errorCode="0">
-    <activeStation ref=""/> <!-- ref = id of the station -->
+    <activeStation ref=""/>
 </OiResponse>
 ```
 The attribute "ref" of the "activeStation" tag represents the id of the active station.
@@ -88,14 +88,14 @@ The attribute "ref" of the "activeStation" tag represents the id of the active s
 ###### Request
 ```xml
 <OiRequest id="5">
-    <activeStation ref=""/> <!-- ref = id of the station -->
+    <activeStation ref=""/>
 </OiRequest>
 ```
 The attribute "ref" of the "activeStation" tag represents the id of the station that shall be activated.
 ###### Response
 ```xml
 <OiResponse ref="5" errorCode="0">
-    <activeStation ref=""/> <!-- ref = id of the station -->
+    <activeStation ref=""/>
 </OiResponse>
 ```
 The attribute "ref" of the "activeStation" tag represents the id of the active station.
@@ -108,7 +108,7 @@ The attribute "ref" of the "activeStation" tag represents the id of the active s
 ###### Response
 ```xml
 <OiResponse ref="6" errorCode="0">
-    <activeCoordinateSystem ref=""/> <!-- ref = id of the station -->
+    <activeCoordinateSystem ref=""/>
 </OiResponse>
 ```
 The attribute "ref" of the "activeCoordinateSystem" tag represents the id of the active coordinate system.
@@ -117,14 +117,14 @@ The attribute "ref" of the "activeCoordinateSystem" tag represents the id of the
 ###### Request
 ```xml
 <OiRequest id="7">
-    <activeCoordinateSystem ref=""/> <!-- ref = id of the station -->
+    <activeCoordinateSystem ref=""/>
 </OiRequest>
 ```
 The attribute "ref" of the "activeCoordinateSystem" tag represents the id of the coordinate system that shall be activated.
 ###### Response
 ```xml
 <OiResponse ref="7" errorCode="0">
-    <activeCoordinateSystem ref=""/> <!-- ref = id of the station -->
+    <activeCoordinateSystem ref=""/>
 </OiResponse>
 ```
 The attribute "ref" of the "activeCoordinateSystem" tag represents the id of the active coordinate system.
@@ -158,9 +158,11 @@ The attribute "type" of the "readingType" tag represents the type of reading (ca
 | 4 | Returns a temperature. |
 | 5 | Returns a level measurement (RX, RY, RZ). |
 ###### Response
+The response message to a "StartWatchWindow" task is shown below.
 ```xml
 <OiResponse ref="11" errorCode="0"/>
 ```
+Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a message of the below format. Depending on the reading type that was requested one of the shown sub tags ("cartesian", "polar", etc.) will be included.
 ```xml
 <OiResponse ref="11" errorCode="0">
     <cartesian x="" y="" z=""/>
@@ -186,30 +188,33 @@ The attribute "type" of the "readingType" tag represents the type of reading (ca
 ###### Request
 ```xml
 <OiRequest id="13">
-    <mode value=""/> <!-- sequence | nearest -->
-    <allGeometries value=""/> <!-- 1 | 0 -->
-    <groups> <!-- optional -->
+    <mode value=""/>
+    <allGeometries value=""/>
+    <groups>
         <group name=""/>
     </groups>
-    <geometries> <!-- optional -->
+    <geometries>
         <geometry ref=""/>
     </geometries>
 </OiRequest>
 ```
+Starts a stake out task. Possible values for the attribute "value" of the tag "mode" are "sequence" and nearest", where only "nearest" is implemented in OpenIndy at the moment. Set the attribute "value" of the "allGeometries" tag to "1" if you want to include all geometries in the stake out, or "0" if only geometries of special groups or selected geometries shall be included. The tags "groups" and "geometries" are both optional. If only geometries of special feature groups shall be included in the stake out then you have to add their name.
 ###### Response
 ```xml
 <OiResponse ref="13" errorCode="0">
-    <stakeOutId id=""/> <!-- unique id that identifies the stake out task -->
+    <stakeOutId id=""/>
 </OiResponse>
 ```
+The response to a "StartStakeOut" task is a unique id that identifies your stake out.
 
 #### StopStakeOut
 ###### Request
 ```xml
 <OiRequest id="14">
-    <stakeOutId id=""/> <!-- unique id that identifies the stake out task -->
+    <stakeOutId id=""/>
 </OiRequest>
 ```
+To stop a stake out you have to supply the corresponding stake out id.
 ###### Response
 ```xml
 <OiResponse ref="14" errorCode="0"/>
@@ -219,15 +224,17 @@ The attribute "type" of the "readingType" tag represents the type of reading (ca
 ###### Request
 ```xml
 <OiRequest id="15">
-    <stakeOutId id=""/> <!-- unique id that identifies the stake out task -->
+    <stakeOutId id=""/>
 </OiRequest>
 ```
+This task delivers the next geometry (which is the spatially closest one to the previous geometry)
 ###### Response
 ```xml
 <OiResponse ref="15" errorCode="0">
-    <geometry ref=""/> <!-- id of the geometry that shall be staked out -->
+    <geometry ref=""/>
 </OiResponse>
 ```
+The value "ref" of the "geometry" tag represents the id of the next geometry.
 
 ## Error codes
 | error code | description |
