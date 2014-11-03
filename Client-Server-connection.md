@@ -22,7 +22,7 @@ For a list of possible request types look at the following table.
 | StopStakeOut | 14 | Stop the stake out mode |
 | GetNextGeometry | 15 | In stake out mode get the next geometry to measure |
 
-### Request/Response format
+## Request/Response format
 All request and response messages are XML based. They all have the following format:
 ```xml
 <OiRequest id="">
@@ -34,7 +34,7 @@ All request and response messages are XML based. They all have the following for
 ```
 Each request comes with an id that defines the request type (see the table above). The attribute "ref" of the response tag equals the id of the corresponding request. If the "errorCode" is "0" then no error occured. The XML formats for the request and response messages to the tasks of the table above are shown below.
 
-##### GetProject
+#### GetProject
 ###### Request
 ```xml
 <OiRequest id="0"/>
@@ -42,7 +42,7 @@ Each request comes with an id that defines the request type (see the table above
 ###### Response
 Look [here](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-%28openIndyXML%29) for a description of the OpenIndy XML schema.
 
-##### GetActiveFeature
+#### GetActiveFeature
 ```xml
 <OiRequest id="2"/>
 ```
@@ -52,7 +52,7 @@ Look [here](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-%28ope
 </OiResponse>
 ```
 
-##### SetActiveFeature
+#### SetActiveFeature
 ```xml
 <OiRequest id="3">
     <activeFeature ref=""/> <!-- ref = id of the feature -->
@@ -64,7 +64,7 @@ Look [here](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-%28ope
 </OiResponse>
 ```
 
-##### GetActiveStation
+#### GetActiveStation
 ```xml
 <OiRequest id="4"/>
 ```
@@ -74,7 +74,7 @@ Look [here](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-%28ope
 </OiResponse>
 ```
 
-##### SetActiveStation
+#### SetActiveStation
 ```xml
 <OiRequest id="5">
     <activeStation ref=""/> <!-- ref = id of the station -->
@@ -86,7 +86,7 @@ Look [here](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-%28ope
 </OiResponse>
 ```
 
-##### GetActiveCoordinateSystem
+#### GetActiveCoordinateSystem
 ```xml
 <OiRequest id="6"/>
 ```
@@ -96,7 +96,7 @@ Look [here](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-%28ope
 </OiResponse>
 ```
 
-##### SetActiveCoordinateSystem
+#### SetActiveCoordinateSystem
 ```xml
 <OiRequest id="7">
     <activeCoordinateSystem ref=""/> <!-- ref = id of the station -->
@@ -108,7 +108,7 @@ Look [here](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-%28ope
 </OiResponse>
 ```
 
-##### Measure
+#### Measure
 ```xml
 <OiRequest id="10"/>
 ```
@@ -116,7 +116,7 @@ Look [here](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-%28ope
 <OiResponse ref="10" errorCode="0"/>
 ```
 
-##### StartWatchWindow
+#### StartWatchWindow
 ```xml
 <OiRequest id="11">
     <readingType type=""/> <!-- value between 0 and 5 -->
@@ -136,7 +136,7 @@ Look [here](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-%28ope
 </OiResponse>
 ```
 
-##### StopWatchWindow
+#### StopWatchWindow
 ```xml
 <OiRequest id="12"/>
 ```
@@ -144,7 +144,7 @@ Look [here](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-%28ope
 <OiResponse ref="12" errorCode="0"/>
 ```
 
-##### StartStakeOut
+#### StartStakeOut
 ```xml
 <OiRequest id="13">
     <mode value=""/> <!-- sequence | nearest -->
@@ -163,7 +163,7 @@ Look [here](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-%28ope
 </OiResponse>
 ```
 
-##### StopStakeOut
+#### StopStakeOut
 ```xml
 <OiRequest id="14">
     <stakeOutId id=""/> <!-- unique id that identifies the stake out task -->
@@ -173,7 +173,7 @@ Look [here](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-%28ope
 <OiResponse ref="14" errorCode="0"/>
 ```
 
-##### GetNextGeometry
+#### GetNextGeometry
 ```xml
 <OiRequest id="15">
     <stakeOutId id=""/> <!-- unique id that identifies the stake out task -->
@@ -185,7 +185,7 @@ Look [here](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-%28ope
 </OiResponse>
 ```
 
-### Error codes
+## Error codes
 | error code | description |
 | :------------- | :----------- |
 | 0 | No error occured. |
