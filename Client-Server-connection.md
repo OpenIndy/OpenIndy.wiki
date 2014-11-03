@@ -35,11 +35,11 @@ All request and response messages are XML based. They all have the following for
 Each request comes with an id that defines the request type (see the table above). The attribute "ref" of the response tag equals the id of the corresponding request. If the "errorCode" is "0" then no error occured. The XML formats for the request and response messages to the tasks of the table above are shown below.
 
 ##### GetProject
-####### Request
+###### Request
 ```xml
 <OiRequest id="0"/>
 ```
-####### Response
+###### Response
 Look [here](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-%28openIndyXML%29) for a description of the OpenIndy XML schema.
 
 ##### GetActiveFeature
