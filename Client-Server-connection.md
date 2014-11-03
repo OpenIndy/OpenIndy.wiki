@@ -198,3 +198,4 @@ Each request comes with an id that defines the request type (see the table above
 | 10 | No sensor is available. (e.g. watch window) |
 | 11 | The task id does not exist. (e.g. stake out) |
 | 12 | Stake out is finished. |
+| 13 | You cannot measure a nominal geometry. |
