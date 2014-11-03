@@ -181,3 +181,20 @@ Each request comes with an id that defines the request type (see the table above
     <geometry ref=""/> <!-- id of the geometry that shall be staked out -->
 </OiResponse>
 ```
+
+### Error codes
+| error code | description |
+| :------------- | :----------- |
+| 0 | No error occured. |
+| 1 | No, or wrong, xml format. |
+| 2 | The request id does not exist. |
+| 3 | There is no active feature. (e.g. measure) |
+| 4 | There is no active station. |
+| 5 | There is no active coordinate system. |
+| 6 | The requested feature id does not exist. |
+| 7 | No transformation parameters available. (e.g. aim) |
+| 8 | Task already in process. (e.g. watch window) |
+| 9 | There is no task that could be stopped. (e.g. watch window) |
+| 10 | No sensor available. (e.g. watch window) |
+| 11 | The task id does not exist. (e.g. stake out) |
+| 12 | Stake out is finished. |
