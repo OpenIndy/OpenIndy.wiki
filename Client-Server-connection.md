@@ -43,85 +43,120 @@ Each request comes with an id that defines the request type (see the table above
 Look [here](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-%28openIndyXML%29) for a description of the OpenIndy XML schema.
 
 #### GetActiveFeature
+###### Request
 ```xml
 <OiRequest id="2"/>
 ```
+###### Response
 ```xml
 <OiResponse ref="2" errorCode="0">
-    <activeFeature ref=""/> <!-- ref = id of the feature -->
+    <activeFeature ref=""/>
 </OiResponse>
 ```
+The attribute "ref" of the "activeFeature" tag represents the id of the active feature.
 
 #### SetActiveFeature
+###### Request
 ```xml
 <OiRequest id="3">
     <activeFeature ref=""/> <!-- ref = id of the feature -->
 </OiRequest>
 ```
+The attribute "ref" of the "activeFeature" tag represents the id of the feature that shall be activated.
+###### Response
 ```xml
 <OiResponse ref="3" errorCode="0">
     <activeFeature ref=""/> <!-- ref = id of the feature -->
 </OiResponse>
 ```
+The attribute "ref" of the "activeFeature" tag represents the id of the active feature.
 
 #### GetActiveStation
+###### Request
 ```xml
 <OiRequest id="4"/>
 ```
+###### Response
 ```xml
 <OiResponse ref="4" errorCode="0">
     <activeStation ref=""/> <!-- ref = id of the station -->
 </OiResponse>
 ```
+The attribute "ref" of the "activeStation" tag represents the id of the active station.
 
 #### SetActiveStation
+###### Request
 ```xml
 <OiRequest id="5">
     <activeStation ref=""/> <!-- ref = id of the station -->
 </OiRequest>
 ```
+The attribute "ref" of the "activeStation" tag represents the id of the station that shall be activated.
+###### Response
 ```xml
 <OiResponse ref="5" errorCode="0">
     <activeStation ref=""/> <!-- ref = id of the station -->
 </OiResponse>
 ```
+The attribute "ref" of the "activeStation" tag represents the id of the active station.
 
 #### GetActiveCoordinateSystem
+###### Request
 ```xml
 <OiRequest id="6"/>
 ```
+###### Response
 ```xml
 <OiResponse ref="6" errorCode="0">
     <activeCoordinateSystem ref=""/> <!-- ref = id of the station -->
 </OiResponse>
 ```
+The attribute "ref" of the "activeCoordinateSystem" tag represents the id of the active coordinate system.
 
 #### SetActiveCoordinateSystem
+###### Request
 ```xml
 <OiRequest id="7">
     <activeCoordinateSystem ref=""/> <!-- ref = id of the station -->
 </OiRequest>
 ```
+The attribute "ref" of the "activeCoordinateSystem" tag represents the id of the coordinate system that shall be activated.
+###### Response
 ```xml
 <OiResponse ref="7" errorCode="0">
     <activeCoordinateSystem ref=""/> <!-- ref = id of the station -->
 </OiResponse>
 ```
+The attribute "ref" of the "activeCoordinateSystem" tag represents the id of the active coordinate system.
 
 #### Measure
+###### Request
 ```xml
 <OiRequest id="10"/>
 ```
+Cann be called to measure the active feature. Previously you have to set the active feature to the geometry you want to be measured.
+###### Response
 ```xml
 <OiResponse ref="10" errorCode="0"/>
 ```
 
 #### StartWatchWindow
+###### Request
 ```xml
 <OiRequest id="11">
     <readingType type=""/> <!-- value between 0 and 5 -->
 </OiRequest>
 ```
+The attribute "type" of the "readingType" tag represents the type of reading (cartesian, polar etc.) that shall be returned. See the table below for a list of possible values for the attribute "type".
+| reading type | description |
+| :----------- | :---------- |
+| 0 | Returns a distance value. |
+| 1 | Returns cartesian coordinates (x, y, z). |
+| 2 | Returns polar coordinates (azimuth, zenith, distance). |
+| 3 | Returns azimuth and zenith. |
+| 4 | Returns a temperature. |
+| 5 | Returns a level measurement (RX, RY, RZ). |
+###### Response
 ```xml
 <OiResponse ref="11" errorCode="0"/>
 ```
@@ -137,14 +172,17 @@ Look [here](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-%28ope
 ```
 
 #### StopWatchWindow
+###### Request
 ```xml
 <OiRequest id="12"/>
 ```
+###### Response
 ```xml
 <OiResponse ref="12" errorCode="0"/>
 ```
 
 #### StartStakeOut
+###### Request
 ```xml
 <OiRequest id="13">
     <mode value=""/> <!-- sequence | nearest -->
@@ -157,6 +195,7 @@ Look [here](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-%28ope
     </geometries>
 </OiRequest>
 ```
+###### Response
 ```xml
 <OiResponse ref="13" errorCode="0">
     <stakeOutId id=""/> <!-- unique id that identifies the stake out task -->
@@ -164,21 +203,25 @@ Look [here](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-%28ope
 ```
 
 #### StopStakeOut
+###### Request
 ```xml
 <OiRequest id="14">
     <stakeOutId id=""/> <!-- unique id that identifies the stake out task -->
 </OiRequest>
 ```
+###### Response
 ```xml
 <OiResponse ref="14" errorCode="0"/>
 ```
 
 #### GetNextGeometry
+###### Request
 ```xml
 <OiRequest id="15">
     <stakeOutId id=""/> <!-- unique id that identifies the stake out task -->
 </OiRequest>
 ```
+###### Response
 ```xml
 <OiResponse ref="15" errorCode="0">
     <geometry ref=""/> <!-- id of the geometry that shall be staked out -->
