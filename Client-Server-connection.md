@@ -148,6 +148,7 @@ Cann be called to measure the active feature. Previously you have to set the act
 </OiRequest>
 ```
 The attribute "type" of the "readingType" tag represents the type of reading (cartesian, polar etc.) that shall be returned. See the table below for a list of possible values for the attribute "type".
+
 | reading type | description |
 | :----------- | :---------- |
 | 0 | Returns a distance value. |
