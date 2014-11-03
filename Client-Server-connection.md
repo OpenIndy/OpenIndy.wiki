@@ -113,6 +113,34 @@ Each request comes with an id that defines the request type (see the table above
 <OiResponse ref="10" errorCode="0"/>
 ```
 
+##### StartWatchWindow
+```xml
+<OiRequest id="11">
+    <readingType type=""/> <!-- value between 0 and 5 -->
+</OiRequest>
+```
+```xml
+<OiResponse ref="11" errorCode="0"/>
+```
+```xml
+<OiResponse ref="11" errorCode="0">
+    <cartesian x="" y="" z=""/>
+    <polar azimuth="" zenith="" d=""/>
+    <distance d=""/>
+    <direction r=""/>
+    <temperature t=""/>
+    <level RX="" RY="" RZ=""/>
+</OiResponse>
+```
+
+##### StopWatchWindow
+```xml
+<OiRequest id="12"/>
+```
+```xml
+<OiResponse ref="12" errorCode="0"/>
+```
+
 ##### StartStakeOut
 ```xml
 <OiRequest id="13">
