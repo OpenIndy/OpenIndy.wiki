@@ -166,6 +166,7 @@ The response message to a "StartWatchWindow" task is shown below.
 Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a message of the below format. Depending on the reading type that was requested one of the shown sub tags ("cartesian", "polar", etc.) will be included.
 ```xml
 <OiResponse ref="11" errorCode="0">
+    <geometry id="" name="" />
     <cartesian x="" y="" z=""/>
     <polar azimuth="" zenith="" d=""/>
     <distance d=""/>
