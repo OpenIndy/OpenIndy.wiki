@@ -144,7 +144,7 @@ Cann be called to measure the active feature. Previously you have to set the act
 ###### Request
 ```xml
 <OiRequest id="11">
-    <readingType type=""/> <!-- value between 0 and 5 -->
+    <readingType type=""/> <!-- value between 0 and 6 -->
 </OiRequest>
 ```
 The attribute "type" of the "readingType" tag represents the type of reading (cartesian, polar etc.) that shall be returned. See the table below for a list of possible values for the attribute "type".
@@ -157,6 +157,7 @@ The attribute "type" of the "readingType" tag represents the type of reading (ca
 | 3 | Returns azimuth and zenith. |
 | 4 | Returns a temperature. |
 | 5 | Returns a level measurement (RX, RY, RZ). |
+| 6 | Returns cross and distance values. |
 ###### Response
 The response message to a "StartWatchWindow" task is shown below.
 ```xml
