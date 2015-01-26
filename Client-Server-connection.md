@@ -18,9 +18,7 @@ For a list of possible request types look at the following table.
 | Measure | 10 | Measure the active feature with the active sensor |
 | StartWatchWindow | 11 | Start a watch window stream |
 | StopWatchWindow | 12 | Stop the watch window stream |
-| StartStakeOut | 13 | Start the stake out mode |
-| StopStakeOut | 14 | Stop the stake out mode |
-| GetNextGeometry | 15 | In stake out mode get the next geometry to measure |
+| OiToolRequest | 13 | A special OiTool request |
 
 ## Request/Response format
 All request and response messages are XML based. They all have the following format:
@@ -186,57 +184,19 @@ Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a 
 <OiResponse ref="12" errorCode="0"/>
 ```
 
-#### StartStakeOut
+#### OiToolRequest
 ###### Request
 ```xml
 <OiRequest id="13">
-    <mode value=""/>
-    <allGeometries value=""/>
-    <groups>
-        <group name=""/>
-    </groups>
-    <geometries>
-        <geometry ref=""/>
-    </geometries>
+    <tool iid="" />
+    <!-- dynamic content which depends on the OiTool-plugin -->
 </OiRequest>
 ```
-Starts a stake out task. Possible values for the attribute "value" of the tag "mode" are "sequence" and nearest", where only "nearest" is implemented in OpenIndy at the moment. Set the attribute "value" of the "allGeometries" tag to "1" if you want to include all geometries in the stake out, or "0" if only geometries of special groups or selected geometries shall be included. The tags "groups" and "geometries" are both optional. If only geometries of special feature groups shall be included in the stake out then you have to add their name.
 ###### Response
-```xml
-<OiResponse ref="13" errorCode="0">
-    <stakeOutId id=""/>
+<OiResponse ref="12" errorCode="0">
+    <tool iid="" />
+    <!-- dynamic content which depends on the OiTool-plugin -->
 </OiResponse>
-```
-The response to a "StartStakeOut" task is a unique id that identifies your stake out.
-
-#### StopStakeOut
-###### Request
-```xml
-<OiRequest id="14">
-    <stakeOutId id=""/>
-</OiRequest>
-```
-To stop a stake out you have to supply the corresponding stake out id.
-###### Response
-```xml
-<OiResponse ref="14" errorCode="0"/>
-```
-
-#### GetNextGeometry
-###### Request
-```xml
-<OiRequest id="15">
-    <stakeOutId id=""/>
-</OiRequest>
-```
-This task delivers the next geometry (which is the spatially closest one to the previous geometry)
-###### Response
-```xml
-<OiResponse ref="15" errorCode="0">
-    <geometry ref=""/>
-</OiResponse>
-```
-The value "ref" of the "geometry" tag represents the id of the next geometry.
 
 ## Error codes
 | error code | description |
