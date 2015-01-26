@@ -130,9 +130,11 @@ The attribute "ref" of the "activeCoordinateSystem" tag represents the id of the
 #### Measure
 ###### Request
 ```xml
-<OiRequest id="10"/>
+<OiRequest id="10">
+    <mode name=""/>
+</OiRequest>
 ```
-Cann be called to measure the active feature. Previously you have to set the active feature to the geometry you want to be measured.
+Can be called to measure the active feature. Previously you have to set the active feature to the geometry you want to be measured. The attribute "name" of the tag "mode" may be set to "normal" or "lastReading".
 ###### Response
 ```xml
 <OiResponse ref="10" errorCode="0"/>
