@@ -193,10 +193,12 @@ Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a 
 </OiRequest>
 ```
 ###### Response
+```xml
 <OiResponse ref="12" errorCode="0">
     <tool iid="" />
     <!-- dynamic content which depends on the OiTool-plugin -->
 </OiResponse>
+```
 
 ## Error codes
 | error code | description |
