@@ -6,19 +6,18 @@ For a list of possible request types look at the following table.
 | request type | ID | description |
 | :------------- | :------------- | :----------- |
 | GetProject | 0 | Get the whole OpenIndy project |
-| SetProject | 1 | Restore the given OpenIndy project |
-| GetActiveFeature | 2 | Get the currently selected feature |
-| SetActiveFeature | 3 | Set the active feature |
-| GetActiveStation | 4 | Get the active station |
-| SetActiveStation | 5 | Set the active station |
-| GetActiveCoordinateSystem | 6 | Get the currently selected display coordinate system |
-| SetActiveCoordinateSystem | 7 | Set the display coordinate system |
-| Aim | 8 | Aim the active feature with the active sensor |
-| Move | 9 | Move the active sensor by the given amount |
-| Measure | 10 | Measure the active feature with the active sensor |
-| StartWatchWindow | 11 | Start a watch window stream |
-| StopWatchWindow | 12 | Stop the watch window stream |
-| OiToolRequest | 13 | A special OiTool request |
+| GetActiveFeature | 1 | Get the currently selected feature |
+| SetActiveFeature | 2 | Set the active feature |
+| GetActiveStation | 3 | Get the active station |
+| SetActiveStation | 4 | Set the active station |
+| GetActiveCoordinateSystem | 5 | Get the currently selected display coordinate system |
+| SetActiveCoordinateSystem | 6 | Set the display coordinate system |
+| Aim | 7 | Aim the active feature with the active sensor |
+| Move | 8 | Move the active sensor by the given amount |
+| Measure | 9 | Measure the active feature with the active sensor |
+| StartWatchWindow | 10 | Start a watch window stream |
+| StopWatchWindow | 11 | Stop the watch window stream |
+| OiToolRequest | 12 | A special OiTool request |
 
 ## Request/Response format
 All request and response messages are XML based. They all have the following format:
@@ -43,11 +42,11 @@ Look [here](https://github.com/OpenIndy/OpenIndy/wiki/OpenIndy-XML-Schema-%28ope
 #### GetActiveFeature
 ###### Request
 ```xml
-<OiRequest id="2"/>
+<OiRequest id="1"/>
 ```
 ###### Response
 ```xml
-<OiResponse ref="2" errorCode="0">
+<OiResponse ref="1" errorCode="0">
     <activeFeature ref=""/>
 </OiResponse>
 ```
@@ -56,14 +55,14 @@ The attribute "ref" of the "activeFeature" tag represents the id of the active f
 #### SetActiveFeature
 ###### Request
 ```xml
-<OiRequest id="3">
+<OiRequest id="2">
     <activeFeature ref=""/>
 </OiRequest>
 ```
 The attribute "ref" of the "activeFeature" tag represents the id of the feature that shall be activated.
 ###### Response
 ```xml
-<OiResponse ref="3" errorCode="0">
+<OiResponse ref="2" errorCode="0">
     <activeFeature ref=""/>
 </OiResponse>
 ```
@@ -72,11 +71,11 @@ The attribute "ref" of the "activeFeature" tag represents the id of the active f
 #### GetActiveStation
 ###### Request
 ```xml
-<OiRequest id="4"/>
+<OiRequest id="3"/>
 ```
 ###### Response
 ```xml
-<OiResponse ref="4" errorCode="0">
+<OiResponse ref="3" errorCode="0">
     <activeStation ref=""/>
 </OiResponse>
 ```
@@ -85,14 +84,14 @@ The attribute "ref" of the "activeStation" tag represents the id of the active s
 #### SetActiveStation
 ###### Request
 ```xml
-<OiRequest id="5">
+<OiRequest id="4">
     <activeStation ref=""/>
 </OiRequest>
 ```
 The attribute "ref" of the "activeStation" tag represents the id of the station that shall be activated.
 ###### Response
 ```xml
-<OiResponse ref="5" errorCode="0">
+<OiResponse ref="4" errorCode="0">
     <activeStation ref=""/>
 </OiResponse>
 ```
@@ -101,11 +100,11 @@ The attribute "ref" of the "activeStation" tag represents the id of the active s
 #### GetActiveCoordinateSystem
 ###### Request
 ```xml
-<OiRequest id="6"/>
+<OiRequest id="5"/>
 ```
 ###### Response
 ```xml
-<OiResponse ref="6" errorCode="0">
+<OiResponse ref="5" errorCode="0">
     <activeCoordinateSystem ref=""/>
 </OiResponse>
 ```
@@ -114,14 +113,14 @@ The attribute "ref" of the "activeCoordinateSystem" tag represents the id of the
 #### SetActiveCoordinateSystem
 ###### Request
 ```xml
-<OiRequest id="7">
+<OiRequest id="6">
     <activeCoordinateSystem ref=""/>
 </OiRequest>
 ```
 The attribute "ref" of the "activeCoordinateSystem" tag represents the id of the coordinate system that shall be activated.
 ###### Response
 ```xml
-<OiResponse ref="7" errorCode="0">
+<OiResponse ref="6" errorCode="0">
     <activeCoordinateSystem ref=""/>
 </OiResponse>
 ```
@@ -130,20 +129,20 @@ The attribute "ref" of the "activeCoordinateSystem" tag represents the id of the
 #### Measure
 ###### Request
 ```xml
-<OiRequest id="10">
+<OiRequest id="9">
     <mode name=""/>
 </OiRequest>
 ```
 Can be called to measure the active feature. Previously you have to set the active feature to the geometry you want to be measured. The attribute "name" of the tag "mode" may be set to "normal" or "lastReading".
 ###### Response
 ```xml
-<OiResponse ref="10" errorCode="0"/>
+<OiResponse ref="9" errorCode="0"/>
 ```
 
 #### StartWatchWindow
 ###### Request
 ```xml
-<OiRequest id="11">
+<OiRequest id="10">
     <readingType type=""/> <!-- value between 0 and 6 -->
 </OiRequest>
 ```
@@ -161,11 +160,11 @@ The attribute "type" of the "readingType" tag represents the type of reading (ca
 ###### Response
 The response message to a "StartWatchWindow" task is shown below.
 ```xml
-<OiResponse ref="11" errorCode="0"/>
+<OiResponse ref="10" errorCode="0"/>
 ```
 Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a message of the below format. Depending on the reading type that was requested one of the shown sub tags ("cartesian", "polar", etc.) will be included.
 ```xml
-<OiResponse ref="11" errorCode="0">
+<OiResponse ref="10" errorCode="0">
     <geometry id="" name="" />
     <cartesian x="" y="" z=""/>
     <polar azimuth="" zenith="" d=""/>
@@ -179,17 +178,17 @@ Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a 
 #### StopWatchWindow
 ###### Request
 ```xml
-<OiRequest id="12"/>
+<OiRequest id="11"/>
 ```
 ###### Response
 ```xml
-<OiResponse ref="12" errorCode="0"/>
+<OiResponse ref="11" errorCode="0"/>
 ```
 
 #### OiToolRequest
 ###### Request
 ```xml
-<OiRequest id="13">
+<OiRequest id="12">
     <tool iid="" />
     <!-- dynamic content which depends on the OiTool-plugin -->
 </OiRequest>
@@ -206,16 +205,19 @@ Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a 
 | error code | description |
 | :------------- | :----------- |
 | 0 | No error occured. |
-| 1 | No, or wrong, xml format. |
-| 2 | The request id does not exist. |
-| 3 | There is no active feature. (e.g. measure) |
-| 4 | There is no active station. |
-| 5 | There is no active coordinate system. |
-| 6 | The requested feature id does not exist. |
-| 7 | No transformation parameters are available. (e.g. aim) |
-| 8 | The task is already in process. (e.g. watch window) |
-| 9 | There is no task that could be stopped. (e.g. watch window) |
-| 10 | No sensor is available. (e.g. watch window) |
-| 11 | The task id does not exist. (e.g. stake out) |
-| 12 | Stake out is finished. |
+| 1 | No OpenIndy job available. |
+| 2 | No, or wrong, xml format. |
+| 3 | The request id does not exist. |
+| 4 | There is no active feature. (e.g. measure) |
+| 5 | There is no active station. |
+| 6 | There is no active coordinate system. |
+| 7 | The requested feature id does not exist. |
+| 8 | No transformation parameters are available. (e.g. aim) |
+| 9 | The task is already in process. (e.g. watch window) |
+| 10 | There is no task that could be stopped. (e.g. watch window) |
+| 11 | No sensor is available. (e.g. watch window) |
+| 12 | The task id does not exist. |
 | 13 | You cannot measure a nominal geometry. |
+| 13 | Measurement error. |
+| 13 | No sensor is connected. |
+| 13 | The feature is not solved. |
