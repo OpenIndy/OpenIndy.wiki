@@ -139,11 +139,9 @@ Can be called to aim the active feature. Previously you have to set the active f
 #### Measure
 ###### Request
 ```xml
-<OiRequest id="8">
-    <mode name=""/>
-</OiRequest>
+<OiRequest id="8"/>
 ```
-Can be called to measure the active feature. Previously you have to set the active feature to the geometry you want to be measured. The attribute "name" of the tag "mode" may be set to "normal" or "lastReading".
+Can be called to measure the active feature. Previously you have to set the active feature to the geometry you want to be measured.
 ###### Response
 ```xml
 <OiResponse ref="8" errorCode="0"/>
