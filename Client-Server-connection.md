@@ -13,11 +13,10 @@ For a list of possible request types look at the following table.
 | GetActiveCoordinateSystem | 5 | Get the currently selected display coordinate system |
 | SetActiveCoordinateSystem | 6 | Set the display coordinate system |
 | Aim | 7 | Aim the active feature with the active sensor |
-| Move | 8 | Move the active sensor by the given amount |
-| Measure | 9 | Measure the active feature with the active sensor |
-| StartWatchWindow | 10 | Start a watch window stream |
-| StopWatchWindow | 11 | Stop the watch window stream |
-| OiToolRequest | 12 | A special OiTool request |
+| Measure | 8 | Measure the active feature with the active sensor |
+| StartWatchWindow | 9 | Start a watch window stream |
+| StopWatchWindow | 10 | Stop the watch window stream |
+| OiToolRequest | 11 | A special OiTool request |
 
 ## Request/Response format
 All request and response messages are XML based. They all have the following format:
@@ -126,23 +125,34 @@ The attribute "ref" of the "activeCoordinateSystem" tag represents the id of the
 ```
 The attribute "ref" of the "activeCoordinateSystem" tag represents the id of the active coordinate system.
 
+#### Aim
+###### Request
+```xml
+<OiRequest id="7"/>
+```
+Can be called to aim the active feature. Previously you have to set the active feature to the geometry you want to aim.
+###### Response
+```xml
+<OiResponse ref="7" errorCode="0"/>
+```
+
 #### Measure
 ###### Request
 ```xml
-<OiRequest id="9">
+<OiRequest id="8">
     <mode name=""/>
 </OiRequest>
 ```
 Can be called to measure the active feature. Previously you have to set the active feature to the geometry you want to be measured. The attribute "name" of the tag "mode" may be set to "normal" or "lastReading".
 ###### Response
 ```xml
-<OiResponse ref="9" errorCode="0"/>
+<OiResponse ref="8" errorCode="0"/>
 ```
 
 #### StartWatchWindow
 ###### Request
 ```xml
-<OiRequest id="10">
+<OiRequest id="9">
     <readingType type=""/> <!-- value between 0 and 6 -->
 </OiRequest>
 ```
@@ -160,11 +170,11 @@ The attribute "type" of the "readingType" tag represents the type of reading (ca
 ###### Response
 The response message to a "StartWatchWindow" task is shown below.
 ```xml
-<OiResponse ref="10" errorCode="0"/>
+<OiResponse ref="9" errorCode="0"/>
 ```
 Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a message of the below format. Depending on the reading type that was requested one of the shown sub tags ("cartesian", "polar", etc.) will be included.
 ```xml
-<OiResponse ref="10" errorCode="0">
+<OiResponse ref="9" errorCode="0">
     <geometry id="" name="" />
     <cartesian x="" y="" z=""/>
     <polar azimuth="" zenith="" d=""/>
@@ -178,24 +188,24 @@ Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a 
 #### StopWatchWindow
 ###### Request
 ```xml
-<OiRequest id="11"/>
+<OiRequest id="10"/>
 ```
 ###### Response
 ```xml
-<OiResponse ref="11" errorCode="0"/>
+<OiResponse ref="10" errorCode="0"/>
 ```
 
 #### OiToolRequest
 ###### Request
 ```xml
-<OiRequest id="12">
+<OiRequest id="11">
     <tool iid="" />
     <!-- dynamic content which depends on the OiTool-plugin -->
 </OiRequest>
 ```
 ###### Response
 ```xml
-<OiResponse ref="12" errorCode="0">
+<OiResponse ref="11" errorCode="0">
     <tool iid="" />
     <!-- dynamic content which depends on the OiTool-plugin -->
 </OiResponse>
