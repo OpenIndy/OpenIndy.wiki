@@ -22,18 +22,10 @@ Each of the above request types is a somehow synchronous task. The client sends 
 
 | message type | ID | description |
 | :------------- | :------------- | :----------- |
-| SensorActionStarted | 0 | Get the whole OpenIndy project |
-| SensorActionFinished | 1 | Get the currently selected feature |
-| SetActiveFeature | 2 | Set the active feature |
-| GetActiveStation | 3 | Get the active station |
-| SetActiveStation | 4 | Set the active station |
-| GetActiveCoordinateSystem | 5 | Get the currently selected display coordinate system |
-| SetActiveCoordinateSystem | 6 | Set the display coordinate system |
-| Aim | 7 | Aim the active feature with the active sensor |
-| Measure | 8 | Measure the active feature with the active sensor |
-| StartWatchWindow | 9 | Start a watch window stream |
-| StopWatchWindow | 10 | Stop the watch window stream |
-| OiToolRequest | 11 | A special OiTool request |
+| SensorActionStarted | 1001 | Informs about a started sensor action |
+| SensorActionFinished | 1002 | Informs about a finished sensor action |
+| MessageBox | 1003 | Sends messages that shall be displayed as a message box |
+| RealTimeReading | 1004 | Get real time position information from the sensor (watch window) |
 
 ## Request/Response format
 All request and response messages are XML based. They all have the following format:
