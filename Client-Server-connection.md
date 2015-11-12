@@ -229,14 +229,16 @@ Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a 
 #### GetFeatures
 ###### Request
 ```xml
-<OiRequest id="11">
-    <tool iid="" />
-    <!-- dynamic content which depends on the OiTool-plugin -->
+<OiRequest id="12">
+    <feature> <!-- can contain 0 to n features -->
+        <feature type=""> <!-- type: see table below for available feature types -->
+        </feature>
+    </feature>
 </OiRequest>
 ```
 ###### Response
 ```xml
-<OiResponse ref="11" errorCode="0">
+<OiResponse ref="12" errorCode="0">
     <tool iid="" />
     <!-- dynamic content which depends on the OiTool-plugin -->
 </OiResponse>
