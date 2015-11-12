@@ -17,6 +17,14 @@ For a list of possible request types look at the following table.
 | StartWatchWindow | 9 | Start a watch window stream |
 | StopWatchWindow | 10 | Stop the watch window stream |
 | OiToolRequest | 11 | A special OiTool request |
+| GetFeatures | 12 | Get a list of all features |
+| AddFeatures | 13 | Add features to OpenIndy |
+| GetObservations | 14 | Get a list of observations of a geometry |
+| RemoveObservations | 15 | Remove one or more observations of a geometry |
+| GetGeometryParameters | 16 | Get the parameters of a geometry |
+| GetMeasurementConfigs | 17 | Get a list of all available measurement configs |
+| GetMeasurementConfig | 18 | Get the measurement config of a geometry |
+| SetMeasurementConfig | 19 | Set the measurement config of a geometry |
 
 Each of the above request types is a somehow synchronous task. The client sends a request and OpenIndy will send a response back to the client. In addition to that, OpenIndy also sends messages to its clients asynchronously. Those messages (events) are not triggered by a client request, but are sent whenever a specific event occurs in OpenIndy. All possibile event types are listed below.
 
