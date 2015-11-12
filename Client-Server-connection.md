@@ -224,21 +224,38 @@ All event messages are XML based. They all have the following format:
 <OiResponse ref="" errorCode="">
 </OiResponse>
 ```
-Each eventcomes with an id that defines the event type (see the table above). If the "errorCode" is "0" then no error occured. The XML formats for the events are shown below.
+Each event comes with an id that defines the event type (see the table above). If the "errorCode" is "0" then no error occured. The XML formats for the events are shown below.
 
-#### OiToolRequest
-###### Request
+#### SensorActionStarted
 ```xml
-<OiRequest id="11">
-    <tool iid="" />
-    <!-- dynamic content which depends on the OiTool-plugin -->
-</OiRequest>
+<OiResponse ref="1001" errorCode="0">
+    <action name=""/>
+</OiResponse>
 ```
-###### Response
+
+#### SensorActionFinished
 ```xml
-<OiResponse ref="11" errorCode="0">
-    <tool iid="" />
-    <!-- dynamic content which depends on the OiTool-plugin -->
+<OiResponse ref="1002" errorCode="0">
+    <action success="1" message=""/> <!-- success: 1=true, 0=false -->
+</OiResponse>
+```
+
+#### MessageBox
+```xml
+<OiResponse ref="1003" errorCode="0">
+    <message text="" type="0"/> <!-- type: 0=information, 1=warning, 2=error, 3=critical -->
+</OiResponse>
+```
+
+#### RealTimeReading
+```xml
+<OiResponse ref="1004" errorCode="0">
+    <cartesian x="" y="" z=""/>
+    <polar azimuth="" zenith="" d=""/>
+    <distance d=""/>
+    <direction r=""/>
+    <temperature t=""/>
+    <level RX="" RY="" RZ=""/>
 </OiResponse>
 ```
 
