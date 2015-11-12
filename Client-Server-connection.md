@@ -226,6 +226,22 @@ Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a 
 </OiResponse>
 ```
 
+#### GetFeatures
+###### Request
+```xml
+<OiRequest id="11">
+    <tool iid="" />
+    <!-- dynamic content which depends on the OiTool-plugin -->
+</OiRequest>
+```
+###### Response
+```xml
+<OiResponse ref="11" errorCode="0">
+    <tool iid="" />
+    <!-- dynamic content which depends on the OiTool-plugin -->
+</OiResponse>
+```
+
 ## Event format
 All event messages are XML based. They all have the following format:
 ```xml
