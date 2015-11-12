@@ -18,7 +18,7 @@ For a list of possible request types look at the following table.
 | StopWatchWindow | 10 | Stop the watch window stream |
 | OiToolRequest | 11 | A special OiTool request |
 
-Each of the above request types is a somehow synchronous task. The client sends a request and OpenIndy will send a response back to the client. In addition to that OpenIndy also send messages to its clients asynchronously. Those messages are not triggered by a client request, but are sent whenever a specific event occurs in OpenIndy. All possibile message types are listed below.
+Each of the above request types is a somehow synchronous task. The client sends a request and OpenIndy will send a response back to the client. In addition to that OpenIndy also sends messages to its clients asynchronously. Those messages (events) are not triggered by a client request, but are sent whenever a specific event occurs in OpenIndy. All possibile message types are listed below.
 
 | message type | ID | description |
 | :------------- | :------------- | :----------- |
@@ -201,6 +201,30 @@ Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a 
 ```xml
 <OiResponse ref="10" errorCode="0"/>
 ```
+
+#### OiToolRequest
+###### Request
+```xml
+<OiRequest id="11">
+    <tool iid="" />
+    <!-- dynamic content which depends on the OiTool-plugin -->
+</OiRequest>
+```
+###### Response
+```xml
+<OiResponse ref="11" errorCode="0">
+    <tool iid="" />
+    <!-- dynamic content which depends on the OiTool-plugin -->
+</OiResponse>
+```
+
+## Event format
+All event messages are XML based. They all have the following format:
+```xml
+<OiResponse ref="" errorCode="">
+</OiResponse>
+```
+Each eventcomes with an id that defines the event type (see the table above). If the "errorCode" is "0" then no error occured. The XML formats for the events are shown below.
 
 #### OiToolRequest
 ###### Request
