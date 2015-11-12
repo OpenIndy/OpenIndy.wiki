@@ -18,7 +18,7 @@ For a list of possible request types look at the following table.
 | StopWatchWindow | 10 | Stop the watch window stream |
 | OiToolRequest | 11 | A special OiTool request |
 
-Each of the above request types is a somehow synchronous task. The client sends a request and OpenIndy will send a response back to the client. In addition to that OpenIndy also sends messages to its clients asynchronously. Those messages (events) are not triggered by a client request, but are sent whenever a specific event occurs in OpenIndy. All possibile message types are listed below.
+Each of the above request types is a somehow synchronous task. The client sends a request and OpenIndy will send a response back to the client. In addition to that, OpenIndy also sends messages to its clients asynchronously. Those messages (events) are not triggered by a client request, but are sent whenever a specific event occurs in OpenIndy. All possibile event types are listed below.
 
 | message type | ID | description |
 | :------------- | :------------- | :----------- |
