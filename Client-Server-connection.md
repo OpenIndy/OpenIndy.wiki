@@ -232,6 +232,11 @@ Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a 
 <OiRequest id="12">
     <feature> <!-- can contain 0 to n features -->
         <feature type=""> <!-- type: see table below for available feature types -->
+             <id></id>
+             <name></name>
+             <group></group>
+             <isSolved></isSolved>
+             <isNominal></isNominal> <!-- only included for geometries -->
         </feature>
     </feature>
 </OiRequest>
