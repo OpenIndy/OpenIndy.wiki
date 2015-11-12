@@ -1,4 +1,4 @@
-While OpenIndy is running it is possible for a client to connect to OpenIndy via a TCP connection. A client which knows the IP and the port OpenIndy listens to it can send XML based requests to OpenIndy. Then OpenIndy itself will work off the requested tasks and will send a XML based response message back to the client. There are various possible request types and their corresponding XML formats which are presented here.
+While OpenIndy is running it is possible for a client to connect to OpenIndy via a TCP connection. A client which knows the IP and the port OpenIndy listens to, can send XML based requests to OpenIndy. OpenIndy will then perform the requested tasks and will send a XML based response message back to the client. There are various possible request types and their corresponding XML formats which are presented here.
 
 ## Request types
 For a list of possible request types look at the following table.
@@ -7,6 +7,23 @@ For a list of possible request types look at the following table.
 | :------------- | :------------- | :----------- |
 | GetProject | 0 | Get the whole OpenIndy project |
 | GetActiveFeature | 1 | Get the currently selected feature |
+| SetActiveFeature | 2 | Set the active feature |
+| GetActiveStation | 3 | Get the active station |
+| SetActiveStation | 4 | Set the active station |
+| GetActiveCoordinateSystem | 5 | Get the currently selected display coordinate system |
+| SetActiveCoordinateSystem | 6 | Set the display coordinate system |
+| Aim | 7 | Aim the active feature with the active sensor |
+| Measure | 8 | Measure the active feature with the active sensor |
+| StartWatchWindow | 9 | Start a watch window stream |
+| StopWatchWindow | 10 | Stop the watch window stream |
+| OiToolRequest | 11 | A special OiTool request |
+
+Each of the above request types is a somehow synchronous task. The client sends a request and OpenIndy will send a response back to the client. In addition to that OpenIndy also send messages to its clients asynchronously. Those messages are not triggered by a client request, but are sent whenever a specific event occurs in OpenIndy. All possibile message types are listed below.
+
+| message type | ID | description |
+| :------------- | :------------- | :----------- |
+| SensorActionStarted | 0 | Get the whole OpenIndy project |
+| SensorActionFinished | 1 | Get the currently selected feature |
 | SetActiveFeature | 2 | Set the active feature |
 | GetActiveStation | 3 | Get the active station |
 | SetActiveStation | 4 | Set the active station |
