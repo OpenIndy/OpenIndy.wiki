@@ -145,7 +145,9 @@ The attribute "ref" of the "activeCoordinateSystem" tag represents the id of the
 #### Aim
 ###### Request
 ```xml
-<OiRequest id="7"/>
+<OiRequest id="7">
+    <feature ref=""/>
+</OiRequest>
 ```
 Can be called to aim the active feature. Previously you have to set the active feature to the geometry you want to aim.
 ###### Response
@@ -156,7 +158,9 @@ Can be called to aim the active feature. Previously you have to set the active f
 #### Measure
 ###### Request
 ```xml
-<OiRequest id="8"/>
+<OiRequest id="8">
+    <feature ref=""/>
+</OiRequest>
 ```
 Can be called to measure the active feature. Previously you have to set the active feature to the geometry you want to be measured.
 ###### Response
