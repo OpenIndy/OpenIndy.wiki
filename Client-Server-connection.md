@@ -149,7 +149,6 @@ The attribute "ref" of the "activeCoordinateSystem" tag represents the id of the
     <feature ref=""/>
 </OiRequest>
 ```
-Can be called to aim the active feature. Previously you have to set the active feature to the geometry you want to aim.
 ###### Response
 ```xml
 <OiResponse ref="7" errorCode="0"/>
@@ -162,7 +161,6 @@ Can be called to aim the active feature. Previously you have to set the active f
     <feature ref=""/>
 </OiRequest>
 ```
-Can be called to measure the active feature. Previously you have to set the active feature to the geometry you want to be measured.
 ###### Response
 ```xml
 <OiResponse ref="8" errorCode="0"/>
@@ -324,35 +322,35 @@ Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a 
 #### RemoveObservations
 ###### Request
 ```xml
-<OiRequest id="11">
-    <observations>
+<OiRequest id="15">
+    <observations> <!-- can contain 0 to n observations -->
         <observation id=""/>
     </observations>
 </OiRequest>
 ```
 ###### Response
 ```xml
-<OiResponse ref="11" errorCode="0">
-    <tool iid="" />
-    <!-- dynamic content which depends on the OiTool-plugin -->
-</OiResponse>
+<OiResponse ref="15" errorCode="0"/>
 ```
 
 #### GetParameters
 ###### Request
 ```xml
-<OiRequest id="11">
-    <tool iid="" />
-    <!-- dynamic content which depends on the OiTool-plugin -->
+<OiRequest id="16">
+    <id></id> <!-- id of the feature whose parameters shall be delivered -->
 </OiRequest>
 ```
 ###### Response
 ```xml
-<OiResponse ref="11" errorCode="0">
-    <tool iid="" />
-    <!-- dynamic content which depends on the OiTool-plugin -->
+<OiResponse ref="16" errorCode="0">
+    <id></id> <!-- feature id -->
+    <stdev></stdev>
+    <parameters>
+        <parameter name="" value=""/>
+    </parameters>
 </OiResponse>
 ```
+Possible parameters are: "x", "y", "z", "i", "j", "k", "i 2", "j 2", "k 2", "radius", "radius 2", "aperture", "a", "b", "c", "angle", "distance", "measurement series", "temperature", "length", "tx", "ty", "tz", "rx", "ry", "rz", "sx", "sy", "sz"
 
 #### GetMeasurementConfigs
 ###### Request
