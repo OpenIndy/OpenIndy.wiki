@@ -355,32 +355,51 @@ Possible parameters are: "x", "y", "z", "i", "j", "k", "i 2", "j 2", "k 2", "rad
 #### GetMeasurementConfigs
 ###### Request
 ```xml
-<OiRequest id="11">
-    <tool iid="" />
-    <!-- dynamic content which depends on the OiTool-plugin -->
-</OiRequest>
+<OiRequest id="17"/>
 ```
 ###### Response
 ```xml
-<OiResponse ref="11" errorCode="0">
-    <tool iid="" />
-    <!-- dynamic content which depends on the OiTool-plugin -->
+<OiResponse ref="17" errorCode="0">
+    <measurementConfigs>
+        <measurementConfigs>
+            <name></name>
+            <isSaved></isSaved>
+            <count></count>
+            <iterations></iterations>
+            <measureTwoSides></measureTwoSides>
+            <timeDependent></timeDependent>
+            <distanceDependent></distanceDependent>
+            <timeInterval></timeInterval>
+            <distanceInterval></distanceInterval>
+            <typeOfReading></typeOfReading>
+        </measurementConfig>
+    </measurementConfigs>
 </OiResponse>
 ```
 
 #### GetMeasurementConfig
 ###### Request
 ```xml
-<OiRequest id="11">
-    <tool iid="" />
-    <!-- dynamic content which depends on the OiTool-plugin -->
+<OiRequest id="18">
+    <id></id> <!-- id of the geometry whose measurement config shall be delivered -->
 </OiRequest>
 ```
 ###### Response
 ```xml
-<OiResponse ref="11" errorCode="0">
-    <tool iid="" />
-    <!-- dynamic content which depends on the OiTool-plugin -->
+<OiResponse ref="18" errorCode="0">
+    <id></id> <!-- geometry id -->
+    <measurementConfigs>
+        <name></name>
+        <isSaved></isSaved>
+        <count></count>
+        <iterations></iterations>
+        <measureTwoSides></measureTwoSides>
+        <timeDependent></timeDependent>
+        <distanceDependent></distanceDependent>
+        <timeInterval></timeInterval>
+        <distanceInterval></distanceInterval>
+        <typeOfReading></typeOfReading>
+    </measurementConfig>
 </OiResponse>
 ```
 
@@ -388,16 +407,14 @@ Possible parameters are: "x", "y", "z", "i", "j", "k", "i 2", "j 2", "k 2", "rad
 ###### Request
 ```xml
 <OiRequest id="11">
-    <tool iid="" />
-    <!-- dynamic content which depends on the OiTool-plugin -->
+    <id></id> <!-- geometry id -->
+    <measurementConfig></measurementConfig> <!-- name of the measurement config -->
+    <isSaved></isSaved> <!-- 0=project config, 1=saved config -->
 </OiRequest>
 ```
 ###### Response
 ```xml
-<OiResponse ref="11" errorCode="0">
-    <tool iid="" />
-    <!-- dynamic content which depends on the OiTool-plugin -->
-</OiResponse>
+<OiResponse ref="11" errorCode="0"/>
 ```
 
 ## Event format
