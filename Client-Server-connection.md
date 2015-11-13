@@ -277,32 +277,47 @@ Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a 
 #### AddFeatures
 ###### Request
 ```xml
-<OiRequest id="11">
-    <tool iid="" />
-    <!-- dynamic content which depends on the OiTool-plugin -->
+<OiRequest id="13">
+    <type></type>
+    <name></name>
+    <group></group>
+    <count></count>
+    <isActual></isActual> <!-- only for geometries (0=false, 1=true) -->
+    <isNominal></isNominal> <!-- only for geometries (0=false, 1=true) -->
+    <nominalSystem></nominalSystem> <!-- only for geometries -->
+    <measurementConfig></measurementConfig> <!-- only for geometries -->
 </OiRequest>
 ```
 ###### Response
 ```xml
-<OiResponse ref="11" errorCode="0">
-    <tool iid="" />
-    <!-- dynamic content which depends on the OiTool-plugin -->
-</OiResponse>
+<OiResponse ref="13" errorCode="0"/>
 ```
 
 #### GetObservations
 ###### Request
 ```xml
-<OiRequest id="11">
-    <tool iid="" />
-    <!-- dynamic content which depends on the OiTool-plugin -->
+<OiRequest id="14">
+    <id></id> <!-- id of the geometry whose observations shall be delivered -->
 </OiRequest>
 ```
 ###### Response
 ```xml
-<OiResponse ref="11" errorCode="0">
-    <tool iid="" />
-    <!-- dynamic content which depends on the OiTool-plugin -->
+<OiResponse ref="14" errorCode="0">
+    <id></id> <!-- geometry id -->
+    <observations> <!-- can contain 0 to n observations -->
+        <observation>
+            <id></id>
+            <x></x>
+            <y></x>
+            <z></x>
+            <vx></vx>
+            <vy></vx>
+            <vz></vx>
+            <v></v>
+            <isUsed></isUsed>
+            <isValid></isValid>
+        </observation>
+    </observations>
 </OiResponse>
 ```
 
@@ -310,8 +325,9 @@ Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a 
 ###### Request
 ```xml
 <OiRequest id="11">
-    <tool iid="" />
-    <!-- dynamic content which depends on the OiTool-plugin -->
+    <observations>
+        <observation id=""/>
+    </observations>
 </OiRequest>
 ```
 ###### Response
