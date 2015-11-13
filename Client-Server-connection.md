@@ -463,6 +463,31 @@ Each event comes with an id that defines the event type (see the table above). I
 </OiResponse>
 ```
 
+#### ActiveFeatureChanged
+```xml
+<OiResponse ref="1005" errorCode="0"/>
+```
+
+#### ActiveStationChanged
+```xml
+<OiResponse ref="1006" errorCode="0"/>
+```
+
+#### ActiveCoordinateSystemChanged
+```xml
+<OiResponse ref="1007" errorCode="0"/>
+```
+
+#### FeatureSetChanged
+```xml
+<OiResponse ref="1008" errorCode="0"/>
+```
+
+#### FeatureAttributesChanged
+```xml
+<OiResponse ref="1009" errorCode="0"/>
+```
+
 ## Error codes
 | error code | description |
 | :------------- | :----------- |
