@@ -21,7 +21,7 @@ For a list of possible request types look at the following table.
 | AddFeatures | 13 | Add features to OpenIndy |
 | GetObservations | 14 | Get a list of observations of a geometry |
 | RemoveObservations | 15 | Remove one or more observations of a geometry |
-| GetGeometryParameters | 16 | Get the parameters of a geometry |
+| GetParameters | 16 | Get the parameters of a feature |
 | GetMeasurementConfigs | 17 | Get a list of all available measurement configs |
 | GetMeasurementConfig | 18 | Get the measurement config of a geometry |
 | SetMeasurementConfig | 19 | Set the measurement config of a geometry |
@@ -273,6 +273,118 @@ Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a 
 | 19 | coordinate system |
 | 20 | station |
 | 21 | transformation parameter |
+
+#### AddFeatures
+###### Request
+```xml
+<OiRequest id="11">
+    <tool iid="" />
+    <!-- dynamic content which depends on the OiTool-plugin -->
+</OiRequest>
+```
+###### Response
+```xml
+<OiResponse ref="11" errorCode="0">
+    <tool iid="" />
+    <!-- dynamic content which depends on the OiTool-plugin -->
+</OiResponse>
+```
+
+#### GetObservations
+###### Request
+```xml
+<OiRequest id="11">
+    <tool iid="" />
+    <!-- dynamic content which depends on the OiTool-plugin -->
+</OiRequest>
+```
+###### Response
+```xml
+<OiResponse ref="11" errorCode="0">
+    <tool iid="" />
+    <!-- dynamic content which depends on the OiTool-plugin -->
+</OiResponse>
+```
+
+#### RemoveObservations
+###### Request
+```xml
+<OiRequest id="11">
+    <tool iid="" />
+    <!-- dynamic content which depends on the OiTool-plugin -->
+</OiRequest>
+```
+###### Response
+```xml
+<OiResponse ref="11" errorCode="0">
+    <tool iid="" />
+    <!-- dynamic content which depends on the OiTool-plugin -->
+</OiResponse>
+```
+
+#### GetParameters
+###### Request
+```xml
+<OiRequest id="11">
+    <tool iid="" />
+    <!-- dynamic content which depends on the OiTool-plugin -->
+</OiRequest>
+```
+###### Response
+```xml
+<OiResponse ref="11" errorCode="0">
+    <tool iid="" />
+    <!-- dynamic content which depends on the OiTool-plugin -->
+</OiResponse>
+```
+
+#### GetMeasurementConfigs
+###### Request
+```xml
+<OiRequest id="11">
+    <tool iid="" />
+    <!-- dynamic content which depends on the OiTool-plugin -->
+</OiRequest>
+```
+###### Response
+```xml
+<OiResponse ref="11" errorCode="0">
+    <tool iid="" />
+    <!-- dynamic content which depends on the OiTool-plugin -->
+</OiResponse>
+```
+
+#### GetMeasurementConfig
+###### Request
+```xml
+<OiRequest id="11">
+    <tool iid="" />
+    <!-- dynamic content which depends on the OiTool-plugin -->
+</OiRequest>
+```
+###### Response
+```xml
+<OiResponse ref="11" errorCode="0">
+    <tool iid="" />
+    <!-- dynamic content which depends on the OiTool-plugin -->
+</OiResponse>
+```
+
+#### SetMeasurementConfig
+###### Request
+```xml
+<OiRequest id="11">
+    <tool iid="" />
+    <!-- dynamic content which depends on the OiTool-plugin -->
+</OiRequest>
+```
+###### Response
+```xml
+<OiResponse ref="11" errorCode="0">
+    <tool iid="" />
+    <!-- dynamic content which depends on the OiTool-plugin -->
+</OiResponse>
+```
 
 ## Event format
 All event messages are XML based. They all have the following format:
