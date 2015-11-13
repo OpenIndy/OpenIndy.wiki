@@ -233,7 +233,11 @@ Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a 
 #### GetFeatures
 ###### Request
 ```xml
-<OiRequest id="12">
+<OiRequest id="12"/>
+```
+###### Response
+```xml
+<OiResponse ref="12" errorCode="0">
     <feature> <!-- can contain 0 to n features -->
         <feature type=""> <!-- type: see table below for available feature types -->
              <id></id>
@@ -243,15 +247,32 @@ Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a 
              <isNominal></isNominal> <!-- only included for geometries -->
         </feature>
     </feature>
-</OiRequest>
-```
-###### Response
-```xml
-<OiResponse ref="12" errorCode="0">
-    <tool iid="" />
-    <!-- dynamic content which depends on the OiTool-plugin -->
 </OiResponse>
 ```
+| type | feature |
+| :----------- | :---------- |
+| 0 | circle |
+| 1 | cone |
+| 2 | cylinder |
+| 3 | ellipse |
+| 4 | ellipsoid |
+| 5 | hyperboloid |
+| 6 | line |
+| 7 | nurbs |
+| 8 | paraboloid |
+| 9 | plane |
+| 10 | point |
+| 11 | point cloud |
+| 12 | angle (scalar entity) |
+| 13 | distance (scalar entity) |
+| 14 | measurement series (scalar entity) |
+| 15 | temperature (scalar entity) |
+| 16 | slotted hole |
+| 17 | sphere |
+| 18 | torus |
+| 19 | coordinate system |
+| 20 | station |
+| 21 | transformation parameter |
 
 ## Event format
 All event messages are XML based. They all have the following format:
