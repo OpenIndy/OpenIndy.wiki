@@ -34,6 +34,11 @@ Each of the above request types is a somehow synchronous task. The client sends 
 | SensorActionFinished | 1002 | Informs about a finished sensor action |
 | MessageBox | 1003 | Sends messages that shall be displayed as a message box |
 | RealTimeReading | 1004 | Get real time position information from the sensor (watch window) |
+| ActiveFeatureChanged | 1005 | Informs about a new active feature |
+| ActiveStationChanged | 1006 | Informs about a new active station |
+| ActiveCoordinateSystemChanged | 1007 | Informs about a new active coordinate system |
+| FeatureSetChanged | 1008 | Informs about added or removed features |
+| FeatureAttributesChanged | 1009 | Informs about feature changes |
 
 ## Request/Response format
 All request and response messages are XML based. They all have the following format:
