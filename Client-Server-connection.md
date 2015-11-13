@@ -406,7 +406,7 @@ Possible parameters are: "x", "y", "z", "i", "j", "k", "i 2", "j 2", "k 2", "rad
 #### SetMeasurementConfig
 ###### Request
 ```xml
-<OiRequest id="11">
+<OiRequest id="19">
     <id></id> <!-- geometry id -->
     <measurementConfig></measurementConfig> <!-- name of the measurement config -->
     <isSaved></isSaved> <!-- 0=project config, 1=saved config -->
@@ -414,7 +414,7 @@ Possible parameters are: "x", "y", "z", "i", "j", "k", "i 2", "j 2", "k 2", "rad
 ```
 ###### Response
 ```xml
-<OiResponse ref="11" errorCode="0"/>
+<OiResponse ref="19" errorCode="0"/>
 ```
 
 ## Event format
