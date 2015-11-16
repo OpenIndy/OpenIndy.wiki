@@ -328,6 +328,7 @@ Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a 
 ###### Request
 ```xml
 <OiRequest id="15">
+    <id></id> <!-- geometry id -->
     <observations> <!-- can contain 0 to n observations -->
         <observation id=""/>
     </observations>
