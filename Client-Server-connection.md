@@ -455,12 +455,7 @@ Each event comes with an id that defines the event type (see the table above). I
 #### RealTimeReading
 ```xml
 <OiResponse ref="1004" errorCode="0">
-    <cartesian x="" y="" z=""/>
-    <polar azimuth="" zenith="" d=""/>
-    <distance d=""/>
-    <direction r=""/>
-    <temperature t=""/>
-    <level RX="" RY="" RZ=""/>
+    <measurement name="" value=""/> <!-- name=x|y|z|azimuth|zenith|distance -->
 </OiResponse>
 ```
 
