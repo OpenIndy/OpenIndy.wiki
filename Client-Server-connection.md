@@ -394,7 +394,7 @@ Possible parameters are: "x", "y", "z", "i", "j", "k", "i 2", "j 2", "k 2", "i 3
 ```xml
 <OiResponse ref="18" errorCode="0">
     <id></id> <!-- geometry id -->
-    <measurementConfigs>
+    <measurementConfig>
         <name></name>
         <isSaved></isSaved>
         <count></count>
