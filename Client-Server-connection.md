@@ -356,7 +356,7 @@ Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a 
     </parameters>
 </OiResponse>
 ```
-Possible parameters are: "x", "y", "z", "i", "j", "k", "i 2", "j 2", "k 2", "radius", "radius 2", "aperture", "a", "b", "c", "angle", "distance", "measurement series", "temperature", "length", "tx", "ty", "tz", "rx", "ry", "rz", "sx", "sy", "sz"
+Possible parameters are: "x", "y", "z", "i", "j", "k", "i 2", "j 2", "k 2", "i 3", "j 3", "k 3", "radius", "radius 2", "aperture", "a", "b", "c", "angle", "distance", "measurement series", "temperature", "length", "tx", "ty", "tz", "rx", "ry", "rz", "sx", "sy", "sz"
 
 #### GetMeasurementConfigs
 ###### Request
