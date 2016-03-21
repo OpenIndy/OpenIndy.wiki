@@ -354,6 +354,7 @@ Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a 
     <name></name>
     <group></group>
     <type></type>
+    <isSolved></isSolved>
     <isNominal></isNominal>
     <parameters>
         <parameter name="" value=""/>
