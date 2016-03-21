@@ -351,6 +351,10 @@ Until you call the "StopWatchWindow" task in regular intervals OpenIndy sends a 
 <OiResponse ref="16" errorCode="0">
     <id></id> <!-- feature id -->
     <stdev></stdev>
+    <name></name>
+    <group></group>
+    <type></type>
+    <isNominal></isNominal>
     <parameters>
         <parameter name="" value=""/>
     </parameters>
